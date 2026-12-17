@@ -1,0 +1,1 @@
+{"dependencies":{"@stellar/stellar-sdk":"^14.0.0"},"description":"Escrow payments between AI agents on Stellar (Soroban contract + JS demo)","license":"MIT","name":"stellar-agent-escrow","scripts":{"demo":"node demo/demo.mjs","deploy":"node scripts/deploy.mjs"},"type":"module","version":"0.1.0"}
